@@ -1,0 +1,16 @@
+import wollok.game.*
+import link.*
+import movimiento.*
+
+program zelda {
+	game.title("Zelda Aguado")
+	game.width(50)
+	game.height(35)
+	game.cellSize(25)
+	game.boardGround("fondo1.png")
+
+	game.addVisual(link)
+	movimiento.configurarFlechas(link)
+
+	game.start()
+}
